@@ -102,9 +102,9 @@ p{margin:0}
 .hero h1 .g{background:linear-gradient(100deg,var(--gold-2),var(--gold) 40%,#a57f2c 90%);
   -webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{color:#d8d0c2;font-size:clamp(1.06rem,2.6vw,1.34rem);max-width:44ch;line-height:1.8}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.hero-note{margin-top:18px;color:var(--muted);font-size:.92rem}
-.hero-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;row-gap:14px}
+.hero-note{margin-top:26px;color:#b3aa9c;font-size:.94rem;line-height:1.85;max-width:52ch}
+.hero-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
 .chip{font-size:.88rem;color:#cfc7b8;border:1px solid rgba(255,255,255,.09);border-radius:999px;
   padding:6px 13px;background:rgba(255,255,255,.025)}
 
@@ -186,7 +186,7 @@ footer a:hover{color:var(--gold-2)}
   display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:#8e8779;font-size:.84rem}
 
 /* ── واتساب عايم ── */
-.float-wa{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;display:inline-flex;
+.float-wa{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;display:inline-flex;
   align-items:center;gap:10px;padding:13px 18px;border-radius:999px;font-weight:800;font-size:.98rem;
   background:linear-gradient(135deg,var(--gold-2),var(--gold) 60%,#b98f31);color:#1a1405;
   box-shadow:0 14px 34px -12px rgba(217,180,90,.8)}
@@ -249,7 +249,7 @@ footer a:hover{color:var(--gold-2)}
           شوف الأنظمة شغالة
         </a>
       </div>
-      <p class="hero-note">الأسعار بالجنيه المصري، وهي أسعار مقترحة بنتفق على النهائي قبل ما نبدأ الشغل.</p>
+      <p class="hero-note">الأسعار بالجنيه المصري، ومقترحة بنتفق على النهائي قبل الشغل.</p>
       <div class="hero-strip">
         <span class="chip">مواقع</span><span class="chip">متاجر</span><span class="chip">أنظمة مطاعم وعيادات</span>
         <span class="chip">لوحة إدارة</span><span class="chip">دعوات رقمية</span><span class="chip">داتا</span><span class="chip">إعلانات مموّلة</span>
@@ -302,9 +302,8 @@ footer a:hover{color:var(--gold-2)}
       <div>
         <h4>تواصل</h4>
         <p>
-          واتساب: <a href="#" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان.">01228795861</a><br>
-          تليفون: <a href="tel:01228795861">01228795861</a><br>
-          01021332453
+          واتساب واتصال: <a href="#" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان.">01228795861</a><br>
+          تليفون تاني: <a href="tel:01021332453">01021332453</a>
         </p>
       </div>
       <div>
@@ -344,8 +343,8 @@ const PRICES = {
   site1:      { amount: 3000 },
   site2:      { amount: 5000 },
   store:      { amount: 10000 },
-  restaurant: { amount: 15000, note: 'بالإضافة إلى 1,000 ج.م شهريًا' },
-  clinic:     { amount: 15000, note: 'بالإضافة إلى 1,000 ج.م شهريًا' },
+  restaurant: { amount: 7000,  note: 'بالإضافة إلى 1,500 ج.م شهريًا' },
+  clinic:     { amount: 7000,  note: 'بالإضافة إلى 1,500 ج.م شهريًا' },
   admin:      { amount: 3000 },
   invite:     { amount: 1500, note: 'ومعاها صورة واتساب جاهزة بـ 2,000 ج.م' },
   care:       { amount: 1500, per: 'شهريًا' },
