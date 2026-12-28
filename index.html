@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خدمات الفرسان وأسعارها — مواقع ومتاجر وأنظمة ودعوات وإعلانات</title>
+<meta name="description" content="كل خدمات وكالة الفرسان في صفحة واحدة وبأسعار مكتوبة: مواقع، متاجر إلكترونية، أنظمة مطاعم وعيادات، لوحة إدارة، دعوات رقمية، قوائم داتا، وإدارة إعلانات.">
+<meta name="theme-color" content="#070707">
+<link rel="canonical" href="https://ah890364-cloud.github.io/fursan-services/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="وكالة الفرسان للتسويق الإلكتروني والاستثمار العقاري">
+<meta property="og:title" content="كل خدمات الفرسان وأسعارها">
+<meta property="og:description" content="مواقع، متاجر، أنظمة مطاعم وعيادات، لوحة إدارة، دعوات رقمية، داتا، وإدارة إعلانات — بأسعار مكتوبة وشغل شغال تقدر تفتحه.">
+<meta property="og:url" content="https://ah890364-cloud.github.io/fursan-services/">
+<meta property="og:image" content="https://ah890364-cloud.github.io/fursan-services/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="خدمات الفرسان وأسعارها">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كل خدمات الفرسان وأسعارها">
+<meta name="twitter:description" content="مواقع، متاجر، أنظمة، دعوات، داتا وإعلانات — بأسعار مكتوبة.">
+<meta name="twitter:image" content="https://ah890364-cloud.github.io/fursan-services/og.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#070707; --bg-2:#0d0c0a; --ink:#f7f1e3; --muted:#a89f92;
+  --gold:#d9b45a; --gold-2:#f7e39b; --gold-3:#8f6f28;
+  --line:rgba(217,180,90,.22); --card:#100f0d;
+  --pad:clamp(18px,5vw,56px);
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Tajawal","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(17px,1.05vw + 13px,19px); line-height:1.75;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.25;margin:0;font-weight:900;letter-spacing:-.4px}
+p{margin:0}
+
+/* ── خلفية: ذهب خفيف + أسهم استثمار بتتحرك ── */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:var(--bg)}
+.bg .glow{position:absolute;inset:-30% -10% auto;height:75vh;
+  background:radial-gradient(60% 60% at 70% 20%,rgba(217,180,90,.16),transparent 70%),
+             radial-gradient(50% 50% at 15% 0%,rgba(217,180,90,.10),transparent 70%);
+  filter:blur(10px)}
+.bg svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.bg .arrow{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;
+  opacity:0;animation:rise 14s linear infinite}
+@keyframes rise{
+  0%{transform:translateY(28px);opacity:0}
+  15%{opacity:.55}
+  70%{opacity:.35}
+  100%{transform:translateY(-40px);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){.bg .arrow{animation:none;opacity:.25}}
+
+.wrap{position:relative;z-index:1}
+.inner{width:100%;max-width:1180px;margin:0 auto;padding-inline:var(--pad)}
+
+/* ── الهيدر ── */
+.topbar{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:linear-gradient(180deg,rgba(7,7,7,.92),rgba(7,7,7,.72));
+  border-bottom:1px solid rgba(217,180,90,.14)}
+.topbar .row{display:flex;align-items:center;gap:14px;justify-content:space-between;padding-block:12px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand .emblem{width:42px;height:42px;flex:0 0 auto}
+.brand b{display:block;font-size:1.02rem;font-weight:900;color:var(--gold-2);letter-spacing:.2px}
+.brand .tagline{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.5px;white-space:nowrap}
+.top-cta{display:flex;gap:8px;align-items:center}
+.top-cta .btn{padding:10px 16px;font-size:.95rem}
+@media(max-width:520px){.brand .tagline{display:none}.top-cta .ghost{display:none}}
+
+/* ── أزرار ── */
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;font-weight:700;
+  padding:14px 24px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;font-size:1.02rem;line-height:1}
+.btn svg{width:19px;height:19px;flex:0 0 auto}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#b98f31);color:#1a1405;
+  box-shadow:0 10px 28px -12px rgba(217,180,90,.75)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(217,180,90,.9)}
+.btn-ghost{background:rgba(255,255,255,.02);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:rgba(217,180,90,.55);transform:translateY(-2px)}
+.btn-line{background:transparent;border-color:rgba(217,180,90,.45);color:var(--gold-2);padding:11px 18px;font-size:.95rem}
+.btn-line:hover{background:rgba(217,180,90,.1)}
+
+/* ── الهيرو ── */
+.hero{padding-block:clamp(46px,8vw,104px) clamp(34px,6vw,70px);position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:.86rem;
+  letter-spacing:1.6px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:7px 15px;
+  background:rgba(217,180,90,.06)}
+.hero h1{font-size:clamp(2.3rem,7.2vw,4.6rem);margin-block:20px 14px;font-weight:900}
+.hero h1 .g{background:linear-gradient(100deg,var(--gold-2),var(--gold) 40%,#a57f2c 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:#d8d0c2;font-size:clamp(1.06rem,2.6vw,1.34rem);max-width:44ch;line-height:1.8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-note{margin-top:18px;color:var(--muted);font-size:.92rem}
+.hero-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chip{font-size:.88rem;color:#cfc7b8;border:1px solid rgba(255,255,255,.09);border-radius:999px;
+  padding:6px 13px;background:rgba(255,255,255,.025)}
+
+/* ── أقسام ── */
+.section{padding-block:clamp(30px,5vw,60px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  margin-bottom:clamp(20px,3vw,32px);padding-bottom:14px;border-bottom:1px solid rgba(217,180,90,.16)}
+.sec-head .en{color:var(--gold-3);font-size:.78rem;letter-spacing:2.6px;font-weight:700;display:block;margin-bottom:6px}
+.sec-head h2{font-size:clamp(1.5rem,4vw,2.15rem)}
+.sec-head p{color:var(--muted);font-size:.95rem;max-width:46ch}
+
+/* ── الكروت ── */
+.grid{display:grid;gap:clamp(14px,2vw,22px);grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr))}
+.card{position:relative;display:flex;flex-direction:column;gap:14px;padding:clamp(20px,3vw,28px);
+  border-radius:var(--radius);border:1px solid rgba(217,180,90,.2);
+  background:linear-gradient(165deg,#141210,#0b0a09 65%);
+  box-shadow:0 24px 50px -34px rgba(0,0,0,.95);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(80% 60% at 100% 0%,rgba(217,180,90,.09),transparent 60%)}
+.card:hover{transform:translateY(-4px);border-color:rgba(217,180,90,.45);
+  box-shadow:0 30px 60px -34px rgba(217,180,90,.35)}
+.card.wide{grid-column:1/-1}
+.card.wide .wside{display:flex;flex-direction:column;gap:16px}
+@media(min-width:820px){
+  .card.wide{display:grid;grid-template-columns:1fr minmax(250px,320px);gap:clamp(18px,3vw,34px);align-items:start}
+  .card.wide .wside{padding-inline-start:clamp(18px,3vw,34px);border-inline-start:1px solid rgba(217,180,90,.22)}
+  .card.wide .price{margin-top:0}
+  .card.wide .actions{flex-direction:column}
+  .card.wide .actions .btn{width:100%}
+}
+.card .top{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.card .num{width:38px;height:38px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;
+  border:1px solid rgba(217,180,90,.4);color:var(--gold-2);font-weight:800;font-size:.95rem;
+  background:rgba(217,180,90,.07)}
+.card h3{font-size:clamp(1.22rem,2.6vw,1.42rem);font-weight:800}
+.card .en-name{display:block;color:var(--gold-3);font-size:.7rem;letter-spacing:2px;font-weight:700;margin-top:5px}
+.card .desc{color:#ddd5c7;font-size:1rem;line-height:1.8}
+.gets{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.gets li{display:flex;gap:9px;align-items:flex-start;color:#cfc7b8;font-size:.96rem;line-height:1.6}
+.gets li svg{width:16px;height:16px;flex:0 0 auto;margin-top:6px;color:var(--gold)}
+.price{margin-top:auto;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
+  padding-top:16px;border-top:1px dashed rgba(217,180,90,.25)}
+.price .amount{font-size:clamp(1.6rem,4.6vw,2rem);font-weight:900;color:var(--gold-2);letter-spacing:-.5px}
+.price .cur{color:var(--gold);font-weight:700;font-size:1rem}
+.price .per{color:var(--muted);font-size:.9rem}
+.price .ask{font-size:1.3rem;font-weight:800;color:var(--gold-2)}
+.card .actions{display:flex;gap:10px;flex-wrap:wrap}
+.card .actions .btn{flex:1 1 auto;justify-content:center;min-width:150px}
+.card .mini{font-size:.82rem;color:var(--muted)}
+
+/* ── إزاي بنشتغل ── */
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.step{padding:22px;border-radius:18px;border:1px solid rgba(255,255,255,.07);
+  background:linear-gradient(160deg,#0f0e0c,#090909)}
+.step .n{color:var(--gold);font-weight:900;font-size:.85rem;letter-spacing:2px}
+.step h3{font-size:1.12rem;margin-block:8px 6px}
+.step p{color:var(--muted);font-size:.95rem}
+.pay{margin-top:18px;display:flex;gap:10px;align-items:flex-start;color:#cfc7b8;font-size:.94rem;
+  border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:rgba(217,180,90,.05)}
+.pay svg{width:18px;height:18px;color:var(--gold);flex:0 0 auto;margin-top:4px}
+
+/* ── بانر تواصل ── */
+.band{margin-block:clamp(26px,5vw,60px);padding:clamp(26px,5vw,48px);border-radius:26px;
+  border:1px solid rgba(217,180,90,.32);text-align:center;
+  background:radial-gradient(90% 120% at 50% 0%,rgba(217,180,90,.16),rgba(12,11,9,.9) 60%)}
+.band h2{font-size:clamp(1.6rem,4.6vw,2.4rem)}
+.band p{color:#d8d0c2;margin-top:10px;font-size:1.02rem}
+.band .hero-cta{justify-content:center}
+
+/* ── الفوتر ── */
+footer{border-top:1px solid rgba(217,180,90,.18);margin-top:clamp(30px,6vw,70px);
+  padding-block:clamp(28px,4vw,44px);background:linear-gradient(180deg,rgba(13,12,10,.6),rgba(7,7,7,1))}
+.fgrid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+footer h4{margin:0 0 10px;font-size:.86rem;letter-spacing:1.4px;color:var(--gold);font-weight:800}
+footer p,footer a{color:#bdb5a7;font-size:.95rem;line-height:1.9}
+footer a:hover{color:var(--gold-2)}
+.fbottom{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.06);
+  display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:#8e8779;font-size:.84rem}
+
+/* ── واتساب عايم ── */
+.float-wa{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;display:inline-flex;
+  align-items:center;gap:10px;padding:13px 18px;border-radius:999px;font-weight:800;font-size:.98rem;
+  background:linear-gradient(135deg,var(--gold-2),var(--gold) 60%,#b98f31);color:#1a1405;
+  box-shadow:0 14px 34px -12px rgba(217,180,90,.8)}
+.float-wa svg{width:22px;height:22px}
+.float-wa span{display:inline}
+@media(max-width:420px){.float-wa span{display:none}.float-wa{padding:15px}}
+@media print{.bg,.float-wa,.topbar{display:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="glow"></div>
+  <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+    <g id="arrows"></g>
+  </svg>
+</div>
+
+<div class="wrap">
+<header class="topbar">
+  <div class="inner row">
+    <a class="brand" href="#top">
+      <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f7e39b"/><stop offset=".55" stop-color="#d9b45a"/><stop offset="1" stop-color="#8f6f28"/>
+        </linearGradient></defs>
+        <path d="M32 3l24 8v20c0 15-10.5 25.5-24 30C18.5 56.5 8 46 8 31V11z" fill="none" stroke="url(#gg)" stroke-width="2.4"/>
+        <path d="M32 10l17 5.8V31c0 11.6-7.6 20-17 23.7C22.6 51 15 42.6 15 31V15.8z" fill="rgba(217,180,90,.07)"/>
+        <path d="M20 34l12-15 12 15" fill="none" stroke="url(#gg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24 40h16" stroke="url(#gg)" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt"><b>وكالة الفرسان</b><span class="tagline">للتسويق الإلكتروني والاستثمار العقاري</span></span>
+    </a>
+    <div class="top-cta">
+      <a class="btn btn-ghost ghost" href="https://ah890364-cloud.github.io/fursan-hub/" target="_blank" rel="noopener">كل الأنظمة</a>
+      <a class="btn btn-gold" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان وعايز أعرف تفاصيل أكتر." href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.55 3.75 1.5 5.28L2 22l5.02-1.64a9.8 9.8 0 0 0 5.02 1.38c5.44 0 9.84-4.4 9.84-9.84S17.48 2 12.04 2zm5.7 13.9c-.24.68-1.4 1.3-1.93 1.35-.53.06-1.02.24-3.44-.9-2.42-1.14-3.9-3.72-4.02-3.9-.12-.18-.94-1.34-.94-2.55 0-1.2.62-1.8.85-2.04.23-.24.5-.3.67-.3l.48.01c.15 0 .36-.06.56.43l.77 1.87c.06.15.1.32.01.5l-.29.44-.4.44c-.13.13-.27.28-.12.53.15.24.66 1.1 1.42 1.78.98.87 1.8 1.15 2.05 1.28.24.12.39.1.53-.06l.77-.9c.18-.21.33-.16.55-.08l1.57.74c.23.11.39.17.45.27.06.1.06.6-.18 1.28z"/></svg>
+        واتساب
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="inner">
+      <span class="eyebrow">الأسعار كلها مكتوبة تحت</span>
+      <h1>كل خدمات الفرسان<br><span class="g">وأسعارها</span></h1>
+      <p class="lead">مواقع ومتاجر، أنظمة إدارة للمطاعم والعيادات، دعوات رقمية، قوائم داتا، وإدارة إعلانات — كل ده من مكان واحد، وكل خدمة بسعرها قدامك.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان وعايز أعرف تفاصيل أكتر." href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.55 3.75 1.5 5.28L2 22l5.02-1.64a9.8 9.8 0 0 0 5.02 1.38c5.44 0 9.84-4.4 9.84-9.84S17.48 2 12.04 2zm5.7 13.9c-.24.68-1.4 1.3-1.93 1.35-.53.06-1.02.24-3.44-.9-2.42-1.14-3.9-3.72-4.02-3.9-.12-.18-.94-1.34-.94-2.55 0-1.2.62-1.8.85-2.04.23-.24.5-.3.67-.3l.48.01c.15 0 .36-.06.56.43l.77 1.87c.06.15.1.32.01.5l-.29.44-.4.44c-.13.13-.27.28-.12.53.15.24.66 1.1 1.42 1.78.98.87 1.8 1.15 2.05 1.28.24.12.39.1.53-.06l.77-.9c.18-.21.33-.16.55-.08l1.57.74c.23.11.39.17.45.27.06.1.06.6-.18 1.28z"/></svg>
+          كلّمنا على واتساب
+        </a>
+        <a class="btn btn-ghost" href="tel:01228795861">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6.6 3h2.2l1.6 4-2 1.3a12 12 0 0 0 5.3 5.3l1.3-2 4 1.6v2.2a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3z"/></svg>
+          01228795861
+        </a>
+        <a class="btn btn-ghost" href="https://ah890364-cloud.github.io/fursan-hub/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+          شوف الأنظمة شغالة
+        </a>
+      </div>
+      <p class="hero-note">الأسعار بالجنيه المصري، وهي أسعار مقترحة بنتفق على النهائي قبل ما نبدأ الشغل.</p>
+      <div class="hero-strip">
+        <span class="chip">مواقع</span><span class="chip">متاجر</span><span class="chip">أنظمة مطاعم وعيادات</span>
+        <span class="chip">لوحة إدارة</span><span class="chip">دعوات رقمية</span><span class="chip">داتا</span><span class="chip">إعلانات مموّلة</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="inner"><div id="groups"></div></div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="inner">
+      <div class="sec-head">
+        <div><span class="en">HOW IT WORKS</span><h2>إزاي بنشتغل</h2></div>
+        <p>أربع خطوات واضحة من أول كلمة لحد ما الشغل يبقى شغال بإيدك.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><h3>كلّمنا</h3><p>ابعت على واتساب وقول عايز إيه، وإحنا نقولك السعر النهائي والميعاد.</p></div>
+        <div class="step"><span class="n">02</span><h3>نتفق</h3><p>نظبط التفاصيل: الصفحات، الألوان، اللي بيدخل واللي بيخرج، والسعر.</p></div>
+        <div class="step"><span class="n">03</span><h3>بنبني</h3><p>بنشتغل وبنوريك الشغل أول بأول، وبنعدّل لحد ما تقول تمام.</p></div>
+        <div class="step"><span class="n">04</span><h3>التسليم</h3><p>بناخدك في جولة على الشغل، وبنعلّمك تديره بنفسك بعد كده.</p></div>
+      </div>
+      <div class="pay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="13" rx="2.5"/><path d="M2.5 10.5h19"/></svg>
+        <span><b>الدفع:</b> 50% مقدم و50% عند التسليم. الموقع بيشتغل على لينك مجاني من غير دومين، ولو عايز دومين باسمك بيتجدد سنويًا.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="inner">
+    <div class="band">
+      <h2>مش لاقي اللي بتدور عليه؟</h2>
+      <p>قوللنا شغلك إيه وعايز توصل لإيه، وإحنا نظبطلك العرض والسعر.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" data-wa="السلام عليكم، عندي شغل ومحتاج أعرف إيه المناسب ليّا من خدمات الفرسان." href="#">كلّمنا على واتساب</a>
+        <a class="btn btn-ghost" href="tel:01228795861">اتصال</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="inner">
+    <div class="fgrid">
+      <div>
+        <h4>وكالة الفرسان</h4>
+        <p>للتسويق الإلكتروني والاستثمار العقاري<br>مواقع، متاجر، أنظمة إدارة، ودعوات رقمية.</p>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <p>
+          واتساب: <a href="#" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان.">01228795861</a><br>
+          تليفون: <a href="tel:01228795861">01228795861</a><br>
+          01021332453
+        </p>
+      </div>
+      <div>
+        <h4>المكتب</h4>
+        <p>شارع 40، مساكن النهضة، بلوك 26 قطعة 13<br>القاهرة</p>
+      </div>
+      <div>
+        <h4>لينكات</h4>
+        <p>
+          <a href="https://ah890364-cloud.github.io/fursan-hub/" target="_blank" rel="noopener">كل الأنظمة في مكان واحد</a><br>
+          <a href="https://ah890364-cloud.github.io/fursan/" target="_blank" rel="noopener">بوابة الأنظمة</a><br>
+          <a href="https://ah890364-cloud.github.io/demos/" target="_blank" rel="noopener">نماذج مواقع جاهزة</a>
+        </p>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 وكالة الفرسان للتسويق الإلكتروني والاستثمار العقاري</span>
+      <span>الأسعار المعروضة مقترحة وقابلة للتغيير.</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<a class="float-wa" data-wa="السلام عليكم، شفت صفحة خدمات الفرسان وعايز أعرف تفاصيل أكتر." href="#" aria-label="واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.55 3.75 1.5 5.28L2 22l5.02-1.64a9.8 9.8 0 0 0 5.02 1.38c5.44 0 9.84-4.4 9.84-9.84S17.48 2 12.04 2zm5.7 13.9c-.24.68-1.4 1.3-1.93 1.35-.53.06-1.02.24-3.44-.9-2.42-1.14-3.9-3.72-4.02-3.9-.12-.18-.94-1.34-.94-2.55 0-1.2.62-1.8.85-2.04.23-.24.5-.3.67-.3l.48.01c.15 0 .36-.06.56.43l.77 1.87c.06.15.1.32.01.5l-.29.44-.4.44c-.13.13-.27.28-.12.53.15.24.66 1.1 1.42 1.78.98.87 1.8 1.15 2.05 1.28.24.12.39.1.53-.06l.77-.9c.18-.21.33-.16.55-.08l1.57.74c.23.11.39.17.45.27.06.1.06.6-.18 1.28z"/></svg>
+  <span>واتساب</span>
+</a>
+
+<script>
+/* ═══════════════════════════════════════════════════════════════════
+   الأسعار — كل الأسعار في المكان الواحد ده وبس.
+   عدّل الرقم اللي جنب اسم الخدمة، والصفحة كلها بتتحدث لوحدها.
+   amount: الرقم بالجنيه   |   ask:true معناها «تواصل للسعر»
+   per: كلمة بعد السعر (زي «شهريًا»)   |   note: سطر صغير تحت السعر
+   ═══════════════════════════════════════════════════════════════════ */
+const PRICES = {
+  site1:      { amount: 3000 },
+  site2:      { amount: 5000 },
+  store:      { amount: 10000 },
+  restaurant: { amount: 15000, note: 'بالإضافة إلى 1,000 ج.م شهريًا' },
+  clinic:     { amount: 15000, note: 'بالإضافة إلى 1,000 ج.م شهريًا' },
+  admin:      { amount: 3000 },
+  invite:     { amount: 1500, note: 'ومعاها صورة واتساب جاهزة بـ 2,000 ج.م' },
+  care:       { amount: 1500, per: 'شهريًا' },
+  data:       { ask: true },
+  ads:        { ask: true }
+};
+
+/* رقم الواتساب */
+const WA = '201228795861';
+
+/* الخدمات: الاسم، الوصف بلغة العميل، اللي بياخده، ولينك حي لو فيه */
+const GROUPS = [
+  {
+    en: 'WEBSITES & STORES', title: 'مواقع ومتاجر',
+    sub: 'موقعك بيبقى بيتك على النت: العميل يشوف شغلك ويكلمك من غير ما يتوه.',
+    items: [
+      {
+        id: 'site1', priceKey: 'site1', name: 'موقع تعريفي — صفحة واحدة',
+        en: 'ONE-PAGE WEBSITE',
+        desc: 'صفحة واحدة بتفتح بسرعة، بتعرّف العميل بمين انت وبتقدم إيه، وبتوصّله ليك على طول.',
+        gets: ['تصميم خاص باسمك وألوانك', 'يفتح على الموبايل بسرعة', 'زرار واتساب وزرار اتصال', 'خدماتك وآراء عملائك والموقع'],
+        link: { url: 'https://ah890364-cloud.github.io/demos/', label: 'شوفها شغالة' }
+      },
+      {
+        id: 'site2', priceKey: 'site2', name: 'موقع متعدد الصفحات',
+        en: 'MULTI-PAGE WEBSITE',
+        desc: 'موقع كامل بعدة صفحات لشركة عندها كلام كتير: كل خدمة في صفحة، وكل حاجة متقسّمة ومفهومة.',
+        gets: ['صفحة لكل خدمة أو قسم', 'قوائم وربط بين الصفحات', 'يظهر في جوجل بأكثر من صفحة', 'نفس الشكل على كل الصفحات'],
+        link: null
+      },
+      {
+        id: 'store', priceKey: 'store', name: 'متجر إلكتروني كامل',
+        en: 'ONLINE STORE',
+        desc: 'متجر بيبيع فعلاً: العميل يختار، يحط في السلة، يدفع، وانت بتشوف الطلب والمخزون.',
+        gets: ['سلة شراء وأكواد خصم', 'دفع أونلاين وشحن', 'لوحة مخزون وطلبات', 'تقارير مبيعات'],
+        link: null
+      }
+    ]
+  },
+  {
+    en: 'BUSINESS SYSTEMS', title: 'أنظمة إدارة',
+    sub: 'أنظمة شغالة بالفعل — تفتحها من الموبايل أو الكمبيوتر وتشتغل عليها من أول يوم.',
+    items: [
+      {
+        id: 'restaurant', priceKey: 'restaurant', name: 'نظام مطاعم كامل',
+        en: 'RESTAURANT SYSTEM',
+        desc: 'كل شغل المطعم في نظام واحد: الترابيزات، الأوردرات، المطبخ، الفاتورة، والتقارير.',
+        gets: ['منيو QR للعميل', 'ترابيزات وأوردرات ودليفري وتيك أواي', 'شاشة مطبخ بتستلم الطلب أول ما يتعمل', 'فاتورة واتساب وتقارير يومية'],
+        link: { url: 'https://ah890364-cloud.github.io/fursan-restaurant-system/', label: 'شوفها شغالة' }
+      },
+      {
+        id: 'clinic', priceKey: 'clinic', name: 'نظام عيادات كامل',
+        en: 'CLINIC SYSTEM',
+        desc: 'مواعيد وحجز أونلاين، ملف كل مريض بتاريخه، والفاتورة — بدل الدفتر والورق.',
+        gets: ['حجز أونلاين بلينك للمرضى', 'ملف المريض وتاريخ الزيارات', 'شاشة الاستقبال والطابور', 'فاتورة وطباعة وتقارير'],
+        link: { url: 'https://ah890364-cloud.github.io/fursan-clinic-system/', label: 'شوفها شغالة' }
+      },
+      {
+        id: 'admin', priceKey: 'admin', name: 'لوحة مراقبة وإدارة',
+        en: 'ADMIN DASHBOARD',
+        desc: 'لوحة واحدة بتشوف فيها كل حساباتك واشتراكاتها وأرقامها، وتتحكم في كل حاجة من مكان واحد.',
+        gets: ['كل الحسابات في شاشة واحدة', 'اشتراكات وأكواد تفعيل', 'أرقام وتقارير محدّثة', 'صلاحيات لكل مستخدم'],
+        link: { url: 'https://ah890364-cloud.github.io/fursan-admin/', label: 'شوفها شغالة' }
+      }
+    ]
+  },
+  {
+    en: 'DIGITAL INVITATIONS', title: 'دعوات رقمية',
+    sub: 'دعوة تفتح على موبايل المدعو بلينك، وبتتشارك على واتساب في ثانية.',
+    items: [
+      {
+        id: 'invite', priceKey: 'invite', name: 'دعوة رقمية على لينك',
+        en: 'DIGITAL INVITATION', wide: true,
+        desc: 'دعوة للفرح أو الافتتاح أو المناسبة: التفاصيل والموعد واللوكيشن على الخريطة، وكل حاجة بتفتح على الموبايل من غير تحميل.',
+        gets: ['لينك خاص للدعوة تبعته لكل المدعوين', 'الموعد وعدّاد للأيام واللوكيشن على الخريطة', 'زرار «أضف للتقويم» وزرار واتساب', 'صورة واتساب جاهزة للمشاركة (بـ 2,000 ج.م)'],
+        link: { url: 'https://ah890364-cloud.github.io/yusuf-amira-lux/', label: 'شوف دعوات شغالة' },
+        link2: { url: 'https://ah890364-cloud.github.io/opening/', label: 'وشوف دعوة افتتاح مكتب' }
+      }
+    ]
+  },
+  {
+    en: 'MARKETING & SUPPORT', title: 'تسويق وداتا ومتابعة',
+    sub: 'اللي بيخلّي الشغل يجيب عملاء، واللي بيخلّيه شغال بعد كده.',
+    items: [
+      {
+        id: 'data', priceKey: 'data', name: 'قوائم داتا',
+        en: 'DATA LISTS',
+        desc: 'قوايم محلات وشركات ومصانع بنشاط ومحافظة محددة، بترتيب ينفعك في البيع والتواصل.',
+        gets: ['النشاط اللي انت عايزه بس', 'محافظة أو أكتر', 'اسم ورقم وعنوان', 'ملف PDF جاهز للشغل'],
+        link: null
+      },
+      {
+        id: 'ads', priceKey: 'ads', name: 'إدارة إعلانات مموّلة',
+        en: 'PAID ADS',
+        desc: 'بنظبط الحملة من أول الاستهداف لحد متابعة النتائج، وانت بتشوف أرقامك بنفسك.',
+        gets: ['استهداف وجمهور مظبوط', 'تصميم وكلام الإعلان', 'متابعة يومية وتحسين', 'تقرير بالنتائج والتكلفة'],
+        link: null
+      },
+      {
+        id: 'care', priceKey: 'care', name: 'صيانة شهرية',
+        en: 'MONTHLY CARE',
+        desc: 'بنتابع موقعك أو نظامك كل شهر: تحديثات، نسخة احتياطية، وأي عطل بنصلحه بسرعة.',
+        gets: ['تحديثات دورية', 'نسخة احتياطية من الشغل', 'إصلاح أي عطل', 'تعديلات صغيرة في المحتوى'],
+        link: null
+      }
+    ]
+  }
+];
+
+/* ───────────── بناء الصفحة ───────────── */
+const ICON_CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const ICON_EXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>';
+
+const waLink = (msg) => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+
+function priceHTML(key) {
+  const p = PRICES[key] || {};
+  if (p.ask) return '<div class="price"><span class="ask">تواصل للسعر</span></div>';
+  const n = Number(p.amount).toLocaleString('en-US');
+  return '<div class="price">' +
+    '<span class="amount">' + n + '</span>' +
+    '<span class="cur">ج.م</span>' +
+    (p.per ? '<span class="per">' + p.per + '</span>' : '') +
+    (p.note ? '<span class="mini" style="flex-basis:100%">' + p.note + '</span>' : '') +
+    '</div>';
+}
+
+function cardHTML(s, num) {
+  const ask = 'عايز أعرف تفاصيل وسعر: ' + s.name;
+  const demo = s.link
+    ? '<a class="btn btn-line" href="' + s.link.url + '" target="_blank" rel="noopener">' + ICON_EXT + s.link.label + '</a>'
+    : '';
+  const demo2 = s.link2
+    ? '<a class="btn btn-line" href="' + s.link2.url + '" target="_blank" rel="noopener">' + ICON_EXT + s.link2.label + '</a>'
+    : '';
+  const order = s.link
+    ? '<a class="btn btn-ghost" href="' + waLink(ask) + '">عايز الخدمة دي</a>'
+    : '<a class="btn btn-gold" href="' + waLink(ask) + '">اطلب السعر</a>';
+  const head = '<div class="top"><h3>' + s.name + '<span class="en-name">' + s.en + '</span></h3>' +
+        '<span class="num">' + String(num).padStart(2, '0') + '</span></div>';
+  const body = '<p class="desc">' + s.desc + '</p>' +
+      '<ul class="gets">' + s.gets.map(g => '<li>' + ICON_CHECK + '<span>' + g + '</span></li>').join('') + '</ul>';
+  const side = '<div class="wside">' + priceHTML(s.priceKey) +
+      '<div class="actions">' + demo + demo2 + order + '</div></div>';
+  if (s.wide) {
+    return '<article class="card wide"><div class="wmain">' + head + body + '</div>' + side + '</article>';
+  }
+  return '<article class="card">' + head + body + priceHTML(s.priceKey) +
+      '<div class="actions">' + demo + demo2 + order + '</div></article>';
+}
+
+let counter = 0;
+document.getElementById('groups').innerHTML = GROUPS.map(g => {
+  const cards = g.items.map(s => cardHTML(s, ++counter)).join('');
+  return '<section class="section">' +
+      '<div class="sec-head"><div><span class="en">' + g.en + '</span><h2>' + g.title + '</h2></div>' +
+      '<p>' + g.sub + '</p></div>' +
+      '<div class="grid">' + cards + '</div>' +
+    '</section>';
+}).join('');
+
+/* كل زراير الواتساب */
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+
+/* أسهم استثمار بتطلع في الخلفية */
+(function () {
+  const g = document.getElementById('arrows');
+  if (!g || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let out = '';
+  for (let i = 0; i < 16; i++) {
+    const x = 40 + Math.random() * 1120;
+    const y = 60 + Math.random() * 800;
+    const s = 0.7 + Math.random() * 0.9;
+    const d = (10 + Math.random() * 10).toFixed(1);
+    const delay = (Math.random() * 14).toFixed(1);
+    out += '<g class="arrow" style="animation-duration:' + d + 's;animation-delay:-' + delay + 's" transform="translate(' + x.toFixed(0) + ',' + y.toFixed(0) + ') scale(' + s.toFixed(2) + ')">' +
+      '<path d="M0 0 L14 -16 L26 -6 L42 -30"/>' +
+      '<path d="M32 -30 L42 -30 L42 -20"/>' +
+      '</g>';
+  }
+  g.innerHTML = out;
+})();
+
+</script>
+</body>
+</html>
